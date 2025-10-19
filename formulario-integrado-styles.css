@@ -1,0 +1,471 @@
+/* ============================================
+   RESET E BASE
+   ============================================ */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* ============================================
+   CONTAINER DA PÁGINA
+   ============================================ */
+.page-container {
+    width: 100%;
+    max-width: 650px;
+}
+
+.form-wrapper {
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+/* ============================================
+   HEADER DO FORMULÁRIO
+   ============================================ */
+.form-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #D4AF37;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-header p {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ============================================
+   FORMULÁRIO
+   ============================================ */
+.inscricao-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* ============================================
+   GRUPOS DE CAMPOS
+   ============================================ */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    position: relative;
+}
+
+/* ============================================
+   LABELS
+   ============================================ */
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #D4AF37;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ============================================
+   INPUTS BASE - Estilo inspirado no CSS fornecido
+   ============================================ */
+.form-input {
+    padding: 14px 16px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(212, 175, 55, 0.2) !important;
+    border-radius: 6px !important;
+    color: #ffffff !important;
+    font-size: 15px !important;
+    transition: all 0.3s ease !important;
+    outline: none !important;
+    width: 100%;
+}
+
+.form-input::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.form-input:focus {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: #D4AF37 !important;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15) !important;
+}
+
+.form-input:hover:not(:focus) {
+    background: rgba(212, 175, 55, 0.12) !important;
+    border-color: rgba(212, 175, 55, 0.4) !important;
+}
+
+/* ============================================
+   ESTADO DE ERRO
+   ============================================ */
+.form-input.error {
+    border-color: #ff4444 !important;
+    background: rgba(255, 68, 68, 0.1) !important;
+}
+
+.form-input.error:focus {
+    box-shadow: 0 0 0 3px rgba(255, 68, 68, 0.15) !important;
+}
+
+/* ============================================
+   SELECT CUSTOMIZADO
+   ============================================ */
+.form-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L6 6L11 1' stroke='%23D4AF37' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    padding-right: 45px !important;
+    cursor: pointer;
+}
+
+.form-select option {
+    background: #2a2a2a;
+    color: #ffffff;
+    padding: 12px;
+}
+
+/* ============================================
+   CUSTOMIZAÇÃO DO INTL-TEL-INPUT - VERSÃO INTEGRADA
+   ============================================ */
+.iti {
+    width: 100%;
+    display: block;
+}
+
+/* Container do input */
+.iti__input {
+    width: 100% !important;
+    padding-left: 90px !important; /* Espaço para bandeira + código */
+}
+
+/* Botão de seleção de país - INTEGRADO NO INPUT */
+.iti__selected-flag {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 8px 0 14px !important;
+    z-index: 2 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+
+.iti__selected-flag:hover {
+    background: rgba(212, 175, 55, 0.1) !important;
+}
+
+/* Bandeira */
+.iti__flag {
+    margin-right: 6px !important;
+}
+
+/* Código do país */
+.iti__selected-dial-code {
+    color: #D4AF37 !important;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+}
+
+/* Seta do dropdown */
+.iti__arrow {
+    border-top-color: #D4AF37 !important;
+    margin-left: 6px !important;
+}
+
+.iti__arrow--up {
+    border-bottom-color: #D4AF37 !important;
+    border-top-color: transparent !important;
+}
+
+/* ============================================
+   DROPDOWN DE PAÍSES - FUNDO PRETO
+   ============================================ */
+.iti__dropdown {
+    background: #1a1a1a !important;
+    border: 1px solid rgba(212, 175, 55, 0.3) !important;
+    border-radius: 6px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8) !important;
+    margin-top: 4px !important;
+    max-height: 300px !important;
+}
+
+/* Campo de busca */
+.iti__search-input {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(212, 175, 55, 0.2) !important;
+    color: #ffffff !important;
+    padding: 10px 12px !important;
+    border-radius: 4px !important;
+    margin: 8px !important;
+    width: calc(100% - 16px) !important;
+}
+
+.iti__search-input::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.iti__search-input:focus {
+    border-color: #D4AF37 !important;
+    outline: none !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Itens do dropdown */
+.iti__country {
+    padding: 12px 14px !important;
+    transition: all 0.2s ease !important;
+    background: transparent !important;
+}
+
+.iti__country:hover {
+    background: rgba(212, 175, 55, 0.2) !important;
+}
+
+.iti__country.iti__highlight {
+    background: rgba(212, 175, 55, 0.3) !important;
+}
+
+.iti__country.iti__active {
+    background: rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Nome do país - BRANCO */
+.iti__country-name {
+    color: #ffffff !important;
+    font-size: 14px !important;
+}
+
+/* Código do país - DOURADO */
+.iti__dial-code {
+    color: #D4AF37 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+/* Divisor entre países preferidos */
+.iti__divider {
+    border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+    margin: 4px 0 !important;
+}
+
+/* Texto "No results found" */
+.iti__no-results-message {
+    color: rgba(255, 255, 255, 0.6) !important;
+    padding: 12px !important;
+}
+
+/* ============================================
+   MENSAGENS DE ERRO
+   ============================================ */
+.error-message {
+    font-size: 13px;
+    color: #ff4444;
+    min-height: 20px;
+    display: block;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+/* ============================================
+   WRAPPER DO BOTÃO DE SUBMIT
+   ============================================ */
+.form-submit-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.submit-error-message {
+    font-size: 14px;
+    color: #ff4444;
+    text-align: center;
+    font-weight: 600;
+    min-height: 22px;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ============================================
+   BOTÃO DE SUBMIT - Estilo inspirado no CSS fornecido
+   ============================================ */
+.form-submit-btn {
+    padding: 16px 32px !important;
+    background: linear-gradient(135deg, #B8860B, #D4AF37) !important;
+    color: #000000 !important;
+    font-weight: 700 !important;
+    font-size: 16px !important;
+    border: 1px solid #D4AF37 !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    outline: none !important;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.2) !important;
+}
+
+.form-submit-btn:hover {
+    background: #D4AF37 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4) !important;
+}
+
+.form-submit-btn:active {
+    transform: translateY(0);
+}
+
+.form-submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* ============================================
+   MENSAGEM DE SUCESSO
+   ============================================ */
+.success-message {
+    display: none;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.success-message.active {
+    display: block;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #B8860B, #D4AF37);
+    color: #000000;
+    font-size: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-weight: bold;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+}
+
+.success-message h2 {
+    font-size: 28px;
+    color: #D4AF37;
+    margin-bottom: 12px;
+}
+
+.success-message p {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 24px;
+}
+
+.btn-novo {
+    padding: 12px 24px;
+    background: transparent;
+    color: #D4AF37;
+    border: 2px solid #D4AF37;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-novo:hover {
+    background: #D4AF37;
+    color: #000000;
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   RESPONSIVIDADE
+   ============================================ */
+@media (max-width: 768px) {
+    .form-wrapper {
+        padding: 30px 24px;
+    }
+    
+    .form-header h1 {
+        font-size: 26px;
+    }
+    
+    .form-header p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+    
+    .form-wrapper {
+        padding: 24px 20px;
+    }
+    
+    .form-header h1 {
+        font-size: 22px;
+    }
+    
+    .form-input {
+        font-size: 14px !important;
+    }
+    
+    .form-submit-btn {
+        font-size: 14px !important;
+        padding: 14px 24px !important;
+    }
+}
+
+/* ============================================
+   SCROLLBAR CUSTOMIZADA
+   ============================================ */
+.iti__dropdown-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.iti__dropdown-content::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+}
+
+.iti__dropdown-content::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, 0.5);
+    border-radius: 4px;
+}
+
+.iti__dropdown-content::-webkit-scrollbar-thumb:hover {
+    background: rgba(212, 175, 55, 0.7);
+}
+

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário - País Integrado</title>
+    
+    <!-- intl-tel-input CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/css/intlTelInput.css">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="formulario-integrado-styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1>Formulário de Inscrição</h1>
+                <p>Versão: País Integrado no Campo de Telefone</p>
+            </div>
+
+            <form id="inscricaoForm" class="inscricao-form">
+                <div class="form-group">
+                    <label for="nomeCompleto">Nome Completo</label>
+                    <input 
+                        type="text" 
+                        id="nomeCompleto" 
+                        name="nomeCompleto" 
+                        class="form-input"
+                        placeholder="Digite seu nome completo"
+                        required
+                    >
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        class="form-input"
+                        placeholder="seu@email.com"
+                        required
+                    >
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input 
+                        type="tel" 
+                        id="telefone" 
+                        name="telefone" 
+                        class="form-input"
+                        required
+                    >
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="tipoUsuario">Escolha quem você é:</label>
+                    <select 
+                        id="tipoUsuario" 
+                        name="tipoUsuario" 
+                        class="form-input form-select"
+                        required
+                    >
+                        <option value="">Selecione uma opção</option>
+                        <option value="medico">Médico</option>
+                        <option value="nao-medico">Não Médico</option>
+                    </select>
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-submit-wrapper">
+                    <span class="submit-error-message" id="submitErrorMessage"></span>
+                    <button type="submit" class="form-submit-btn" id="submitBtn">
+                        Enviar Inscrição
+                    </button>
+                </div>
+            </form>
+
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">✓</div>
+                <h2>Inscrição Enviada!</h2>
+                <p>Seus dados foram recebidos com sucesso.</p>
+                <button class="btn-novo" onclick="window.formValidator.resetForm()">Nova Inscrição</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- intl-tel-input JS -->
+    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/js/intlTelInput.min.js"></script>
+    
+    <!-- JavaScript de Validação -->
+    <script src="formulario-v2-validation.js"></script>
+</body>
+</html>
+
